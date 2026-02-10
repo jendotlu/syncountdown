@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SynCountdown</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Work+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="badge">SynCountdown</header>
+      <canvas id="ragdoll" class="ragdoll" aria-hidden="true"></canvas>
+
+      <main class="countdown" aria-live="polite">
+        <div class="timer">
+          <div class="unit">
+            <div class="value" data-unit="days">00</div>
+            <div class="label">Days</div>
+          </div>
+          <div class="unit">
+            <div class="value" data-unit="hours">00</div>
+            <div class="label">Hours</div>
+          </div>
+          <div class="unit">
+            <div class="value" data-unit="minutes">00</div>
+            <div class="label">Minutes</div>
+          </div>
+          <div class="unit">
+            <div class="value" data-unit="seconds">00</div>
+            <div class="label">Seconds</div>
+          </div>
+        </div>
+
+        <p class="subtitle">until next Wednesday's sync with Andrew & Rajeev</p>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/matter.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
